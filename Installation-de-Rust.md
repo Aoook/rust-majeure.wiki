@@ -1,4 +1,4 @@
-### Rust est un langage de programmation open source axé sur la performance et la sécurité des systèmes. Il est largement utilisé pour le développement de systèmes d'exploitation, de logiciels embarqués, de serveurs et de nombreux autres domaines.
+Rust est un langage de programmation open source axé sur la performance et la sécurité des systèmes. Il est largement utilisé pour le développement de systèmes d'exploitation, de logiciels embarqués, de serveurs et de nombreux autres domaines.
 
 # Pour installer Rust sur votre système, suivez les étapes suivantes :
 
