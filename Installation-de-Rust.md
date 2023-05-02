@@ -1,6 +1,6 @@
 Rust est un langage de programmation open source axé sur la performance et la sécurité des systèmes. Il est largement utilisé pour le développement de systèmes d'exploitation, de logiciels embarqués, de serveurs et de nombreux autres domaines.
 
-# Pour installer Rust sur votre système, suivez les étapes suivantes :
+# Comment installer Rust
 
 1. Ouvrez votre navigateur Web et accédez au site officiel de Rust à l'adresse suivante : https://www.rust-lang.org/tools/install
 
