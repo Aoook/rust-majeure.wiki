@@ -15,7 +15,7 @@ En ce qui concerne l'installation, tout est indiqué dans la page [Installation 
 
 # Les exercices
 Une fois que vous avez consulté les différentes ressources et que Rust est installé, vous pouvez commencer les exercices.
-Ils sont disponibles directement dans le repository.
+Ils sont disponibles dans cette ici : [Repo des Exercices](https://github.com/Aoook/rust-majeure/tree/exercices).
 En ce qui concerne les pistes permettant de réussir les exercices, elles sont disponible ici : 
 * [Exercice 1 : Les bases](https://github.com/Aoook/rust-majeure/wiki/Exercice-1-:-Les-bases)
 * [Exercice 2 : Mini-jeu](https://github.com/Aoook/rust-majeure/wiki/Exercice-2-:-Mini-jeu)
